@@ -1,0 +1,5 @@
+{
+  "name": "Cahier de Caisse",
+  "description": "Une application simple et élégante pour gérer vos recettes, vos dépenses et suivre votre solde en temps réel.",
+  "requestFramePermissions": []
+}
